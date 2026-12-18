@@ -1,0 +1,36 @@
+src/components/views/scope-too-broad-alert.tsx
+  s_11d598a41b0cf0::t_5bbdc96b6c3d86 1-89
+src/app/(views)/taxonomy/[taxonId]/views/__tests__/view-factories.test.tsx
+  s_11d598a41b0cf0::t_b3546de927a37e 174,178,185,325-331
+src/components/views/__tests__/scope-too-broad-alert.test.tsx
+  s_11d598a41b0cf0::t_dc5c9bfc80634b 1-79
+src/components/views/protein-structure-resource-collection.tsx
+  s_11d598a41b0cf0::t_e95e6cf47b9c71 26,36,58
+src/components/organisms/taxon-views/protein-structures.tsx
+  s_11d598a41b0cf0::t_e95e6cf47b9c71 16
+src/components/views/__tests__/resource-collection.test.tsx
+  s_11d598a41b0cf0::t_3e0f32aca24dbe 8,45,2370-2382,2388-2406,2408
+  s_11d598a41b0cf0::t_9939d87771c77b 2387,2407
+  s_11d598a41b0cf0::t_81b5917cdd38ea 2366-2369,2383
+  s_11d598a41b0cf0::t_cf3e5b4c0707e7 2384-2386
+  s_11d598a41b0cf0::t_74cd171d2e4131 2409-2418
+src/components/views/resource-collection.tsx
+  s_11d598a41b0cf0::t_f7a65d23b83b06 862-871
+  s_11d598a41b0cf0::t_34f871c2d73791 8,53-59,227-228,260,278,422-426,872-884,995-1001
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e52e75b4ed15a35e7e3eae375bf7ffaa5062a3eb",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

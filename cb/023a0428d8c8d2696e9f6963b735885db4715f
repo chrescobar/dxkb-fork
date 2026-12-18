@@ -1,0 +1,61 @@
+src/lib/data-api/client.ts
+  s_11d598a41b0cf0::t_a8c12622ebf277 28-35,37-40,46,50-52,167-181,193-200
+src/components/views/__tests__/resource-collection.test.tsx
+  s_11d598a41b0cf0::t_d3acc5c677bcf2 2380,2399-2400,2425,2431,2474-2502,2504-2506,2510-2513
+  s_11d598a41b0cf0::t_e8487af050a89a 2373,2376-2379,2398,2428-2430,2432-2434,2503,2507-2509
+src/components/errors/error-status-line.tsx
+  s_11d598a41b0cf0::t_500c1af724d677 15
+  s_11d598a41b0cf0::t_0e66405c3e6237 1-14,16
+src/lib/data-api/__tests__/repository-upstream-failures.test.ts
+  s_11d598a41b0cf0::t_997069f6b5fdaf 458-504
+  s_11d598a41b0cf0::t_d3acc5c677bcf2 149,165,168-169,173,177-178
+  s_11d598a41b0cf0::t_f20718c5621cf5 505
+src/components/views/scope-too-broad-alert.tsx
+  s_11d598a41b0cf0::t_0e66405c3e6237 3,15,62,75
+src/app/api/data/[resource]/__tests__/route.test.ts
+  s_11d598a41b0cf0::t_9b78a659564cf6 311
+src/lib/data-api/__tests__/client.test.ts
+  s_11d598a41b0cf0::t_d3acc5c677bcf2 364-365,370,378,381-382,387-408
+  s_11d598a41b0cf0::t_80ac5d3d25c251 357,409-410
+src/lib/data-api/route-errors.ts
+  s_11d598a41b0cf0::t_a8c12622ebf277 16,27-33
+  s_11d598a41b0cf0::t_48ff6a3ad3b7d5 14-15
+src/components/errors/__tests__/error-status-line.test.tsx
+  s_11d598a41b0cf0::t_c75933f7721130 1-42
+src/app/api/data/[resource]/fasta/__tests__/route.test.ts
+  s_11d598a41b0cf0::t_9b78a659564cf6 253
+src/lib/api/query-retry.ts
+  s_11d598a41b0cf0::t_a8c12622ebf277 2,17-25,34
+src/app/api/taxonomy-tree/[operation]/__tests__/route.test.ts
+  s_11d598a41b0cf0::t_d2eb2ed3061149 214
+src/lib/data-api/repository.ts
+  s_11d598a41b0cf0::t_5fa57b5d4a3e81 68-75,78-79,85,90-99,101,1041,1045,1047-1051,1095-1098
+src/components/views/resource-collection.tsx
+  s_11d598a41b0cf0::t_f7a65d23b83b06 7
+  s_11d598a41b0cf0::t_46fbcf944e8cfa 870,883
+src/lib/api/__tests__/query-retry.test.ts
+  s_11d598a41b0cf0::t_d3acc5c677bcf2 31-34
+  s_11d598a41b0cf0::t_3f49d29f8649d0 20-22,27,35-36
+src/app/api/data/[resource]/download/__tests__/route.test.ts
+  s_11d598a41b0cf0::t_9b78a659564cf6 406
+AGENTS.md
+  s_11d598a41b0cf0::t_ac486ba742116e 60
+docs/architecture.md
+  s_11d598a41b0cf0::t_9c4d738ad6e799 96,515
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cb023a0428d8c8d2696e9f6963b735885db4715f",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+src/test-helpers/in-memory-workspace-repository.ts
+  s_87143cf73e16a8::t_32083c0f0e749c 166
+  s_87143cf73e16a8::t_50d563fe86c23b 22,44,272-292
+  s_87143cf73e16a8::t_70c97837fb284e 293-295
+src/lib/services/workspace/share-rules.ts
+  s_87143cf73e16a8::t_132d670681c2be 79-82
+  s_87143cf73e16a8::t_413b4f2fbc6cdc 6-30,45-78,83-88
+  s_87143cf73e16a8::t_d2a57369024622 2
+src/hooks/services/workspace/__tests__/use-workspace-directory.test.tsx
+  s_87143cf73e16a8::t_6e4ed165ff71d2 112,115,117-141
+  s_87143cf73e16a8::t_34f2416fe00a14 116
+  s_87143cf73e16a8::t_fb613c07ec42b4 113-114
+src/lib/services/workspace/adapters/http-workspace-repository.ts
+  s_87143cf73e16a8::t_50d563fe86c23b 28,176-193
+  s_87143cf73e16a8::t_cc2148e69deb94 194-195
+src/lib/services/workspace/__tests__/share-rules.test.ts
+  s_87143cf73e16a8::t_f517c50985a3c6 134
+  s_87143cf73e16a8::t_451baf18ea7b51 73-133,135-178,180
+  s_87143cf73e16a8::t_0e56a0509fb66f 1-6,179
+src/test-helpers/__tests__/in-memory-workspace-repository.test.ts
+  s_87143cf73e16a8::t_32083c0f0e749c 95-165
+src/lib/services/workspace/adapters/__tests__/http-workspace-repository.test.ts
+  s_87143cf73e16a8::t_08ff505250c9b1 868-961
+  s_87143cf73e16a8::t_644d85c607c148 962-964
+src/lib/services/workspace/workspace-repository.ts
+  s_87143cf73e16a8::t_50d563fe86c23b 17,72-73
+  s_87143cf73e16a8::t_adf4ceb445f68a 74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3cdb23e26b9a34751ec4db465fdc6d3d6eb489d",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

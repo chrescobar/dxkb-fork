@@ -1,0 +1,21 @@
+src/lib/services/__tests__/sra-validation.test.ts
+  s_84f5bf49e379a8::t_e1c43a75a74b3e 48-76
+src/lib/services/sra-validation.ts
+  s_84f5bf49e379a8::t_256fd8b480c47d 125-128
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f0f8b78f2879cda15a854e08b8106befd5ef7612",
+  "prompts": {},
+  "sessions": {
+    "s_84f5bf49e379a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "82993f55-2482-49e3-acbf-44a215bf91eb",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

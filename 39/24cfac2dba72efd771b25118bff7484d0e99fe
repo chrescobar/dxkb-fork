@@ -1,0 +1,63 @@
+e2e/fixtures/overrides/index.ts
+  s_87143cf73e16a8::t_98fb24ae0c2d12 11-13,17
+e2e/pages/index.ts
+  s_87143cf73e16a8::t_28f924cf663761 5
+e2e/tests/workspace-share.spec.ts
+  s_87143cf73e16a8::t_51ebf5291afbf1 47
+  s_87143cf73e16a8::t_94ba9df0578eea 105,107,126
+  s_87143cf73e16a8::t_01f486bb64e297 1-46,48-104,106,108-125,127-161
+src/app/api/e2e-mock/[...path]/__tests__/route.test.ts
+  s_87143cf73e16a8::t_e3e6c39e5e4028 976
+  s_87143cf73e16a8::t_f1c06b8ce5570f 998-1007
+  s_87143cf73e16a8::t_06edf09e224e75 1008-1009
+e2e/tests/a11y/keyboard.spec.ts
+  s_87143cf73e16a8::t_145295fcdcaa1d 8,14,578-579,584-585,628-678
+  s_87143cf73e16a8::t_56eb5ee62a5145 679-680
+AGENTS.md
+  s_87143cf73e16a8::t_5054578cb9ac83 133-134
+src/components/workspace/__tests__/workspace-browser-rendering.test.tsx
+  s_87143cf73e16a8::t_7608cb17d76afe 1377,1438,1442
+  s_87143cf73e16a8::t_774dd7e46917a5 16-19,1372-1376,1396,1444-1446
+  s_87143cf73e16a8::t_7410e9e4deb9c1 1378-1395,1397-1408,1410,1412-1437,1439-1441,1443,1447,1451-1452
+  s_87143cf73e16a8::t_328d2515e456cf 1448
+e2e/pages/workspace-page.ts
+  s_87143cf73e16a8::t_28f924cf663761 17-81,218-226
+  s_87143cf73e16a8::t_2d54e864557d5a 16,227
+src/components/workspace/__tests__/workspace-panel.test.tsx
+  s_87143cf73e16a8::t_698f8e9af15512 371,373
+e2e/pages/action-rail.ts
+  s_87143cf73e16a8::t_28f924cf663761 67-71
+e2e/fixtures/overrides/workspace.ts
+  s_87143cf73e16a8::t_b769aade9d573d 163,568-603,606
+  s_87143cf73e16a8::t_2eb18d194e9744 5,86-99,101-145,161-162,354
+  s_87143cf73e16a8::t_51ebf5291afbf1 100
+  s_87143cf73e16a8::t_51db7e8b27adff 146-160,232-236,344,347-353
+  s_87143cf73e16a8::t_772ff6f76370c5 164-165,174,355-356,604-605,607-608,651
+src/app/api/e2e-mock/[...path]/identity.ts
+  s_87143cf73e16a8::t_e3e6c39e5e4028 60
+  s_87143cf73e16a8::t_b584e074f9760a 64-65,67-77,81
+docs/architecture.md
+  s_87143cf73e16a8::t_5054578cb9ac83 96,99,280-281
+  s_87143cf73e16a8::t_b5b37bac11b205 97
+  s_87143cf73e16a8::t_7aed1ae1326576 276,324
+e2e/tests/workspace-rail.spec.ts
+  s_87143cf73e16a8::t_995852532ce374 38
+src/components/workspace/workspace-action-bar.tsx
+  s_87143cf73e16a8::t_367a9d2bb9647b 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3924cfac2dba72efd771b25118bff7484d0e99fe",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

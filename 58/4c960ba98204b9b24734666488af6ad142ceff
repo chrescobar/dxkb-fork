@@ -1,0 +1,19 @@
+e2e/tests/header-hover-contrast.spec.ts
+  s_2b36c57d7fac7b::t_559a45e8c7646f 47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "584c960ba98204b9b24734666488af6ad142ceff",
+  "prompts": {},
+  "sessions": {
+    "s_2b36c57d7fac7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2d66b707-dc7d-4972-8615-ed3091cd2cc5",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

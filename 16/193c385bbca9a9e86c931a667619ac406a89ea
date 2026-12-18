@@ -1,0 +1,29 @@
+e2e/pages/action-rail.ts
+  s_87143cf73e16a8::t_51ebf5291afbf1 201-203
+  s_87143cf73e16a8::t_0bd6ca55071acc 204-206
+e2e/tests/workspace-share.spec.ts
+  s_87143cf73e16a8::t_51ebf5291afbf1 12
+  s_87143cf73e16a8::t_9666dc3cdda667 48
+e2e/tests/workspace-rail.spec.ts
+  s_87143cf73e16a8::t_b8b3ca6eb68a52 122
+  s_87143cf73e16a8::t_a1436a0a8cd07d 4-5,39-120,138,165-191,193
+  s_87143cf73e16a8::t_51ebf5291afbf1 192
+e2e/fixtures/overrides/workspace.ts
+  s_87143cf73e16a8::t_46dd722c08248f 100
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "16193c385bbca9a9e86c931a667619ac406a89ea",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

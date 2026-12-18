@@ -1,0 +1,28 @@
+src/hooks/views/use-narrowing-taxa.ts
+  s_11d598a41b0cf0::t_19d01f0d37456d 12-17,25-50
+  s_11d598a41b0cf0::t_542e556bd891f4 5-7
+src/lib/taxon-view/__tests__/narrowing-taxa.test.ts
+  s_11d598a41b0cf0::t_9a9f8dd2ef30ea 63-84,86-121
+  s_11d598a41b0cf0::t_1c2e614e97f85f 85
+  s_11d598a41b0cf0::t_752d06e1b06886 1-4,122
+src/lib/taxon-view/narrowing-taxa.ts
+  s_11d598a41b0cf0::t_19d01f0d37456d 1-2,38-91
+src/lib/taxon-view/popular-taxa.ts
+  s_11d598a41b0cf0::t_19d01f0d37456d 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "50b3a6701b07e493824041650544bbf470a9451a",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

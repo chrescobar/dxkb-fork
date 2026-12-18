@@ -1,0 +1,35 @@
+src/hooks/services/workspace/__tests__/use-workspace-du.test.tsx
+  s_87143cf73e16a8::t_c398b515edd619 6-9,13,15,77-159
+  s_87143cf73e16a8::t_aeb7e7644b8662 160
+src/components/views/use-retry-keeping-error.ts
+  s_87143cf73e16a8::t_c398b515edd619 14-18,34-36,45-56
+src/components/workspace/workspace-panel.tsx
+  s_87143cf73e16a8::t_c398b515edd619 17,29,47,264-265,267-272,275-276
+e2e/fixtures/overrides/workspace.ts
+  s_87143cf73e16a8::t_c398b515edd619 424-432
+src/components/workspace/__tests__/workspace-panel.test.tsx
+  s_87143cf73e16a8::t_c398b515edd619 1,3,8-11,107-108,161-168,172-173,178-272
+  s_87143cf73e16a8::t_257297a2c7f4fd 273
+docs/architecture.md
+  s_87143cf73e16a8::t_c398b515edd619 276
+src/hooks/services/workspace/use-workspace-du.ts
+  s_87143cf73e16a8::t_c398b515edd619 13-33,39-42,46-47
+src/components/views/__tests__/use-retry-keeping-error.test.tsx
+  s_87143cf73e16a8::t_c398b515edd619 1-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ad0f275f87fa0d483ae01599678126491c7d3c65",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

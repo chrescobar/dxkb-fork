@@ -1,0 +1,80 @@
+src/components/ui/__a11y__/dropdown-menu.a11y.test.tsx
+  s_c3dfc021d79323::t_96b9b67d0cbbd4 44
+public/auspice-dark.css
+  s_c3dfc021d79323::t_08d1c5e17d342b 14,20-21,29-30
+src/components/interactions/graph-truncation-notice.tsx
+  s_c3dfc021d79323::t_08d1c5e17d342b 31
+src/components/ui/__tests__/button-variants.test.ts
+  s_c3dfc021d79323::t_08d1c5e17d342b 54-55
+src/components/navbars/__tests__/user-avatar-theme-submenu.test.tsx
+  s_c3dfc021d79323::t_c6089369299563 76,101,105-110,112,132,140,150-153
+AGENTS.md
+  s_c3dfc021d79323::t_ff9b0531f0fde6 141
+  s_c3dfc021d79323::t_e5dc876e95ca8b 81
+.claude/rules/testing.md
+  s_c3dfc021d79323::t_0dded5d761d216 87
+src/app/globals.css
+  s_c3dfc021d79323::t_e7116aa41cad99 827-828
+src/components/__tests__/theme-provider.test.tsx
+  s_c3dfc021d79323::t_fd9b23ccb82691 54,56
+src/styles/themes.ts
+  s_c3dfc021d79323::t_89da6d3295e69d 1
+src/__tests__/graph-notice-contrast.test.ts
+  s_c3dfc021d79323::t_d553e9925c39bf 126
+  s_c3dfc021d79323::t_81c96d8a4ebd1b 137
+  s_c3dfc021d79323::t_3363a1552677e1 124-125,127
+src/app/advanced-search/influenza/influenza-search-chips.tsx
+  s_c3dfc021d79323::t_08d1c5e17d342b 14
+src/components/ui/button-variants.ts
+  s_c3dfc021d79323::t_bd5d3281d66527 10
+  s_c3dfc021d79323::t_08d1c5e17d342b 19,48
+src/components/navbars/theme-menu-options.tsx
+  s_c3dfc021d79323::t_549afb201753b7 10,14,17-23,25-33
+src/app/advanced-search/influenza/__a11y__/search-type-chips.a11y.test.tsx
+  s_c3dfc021d79323::t_1c103d564d7abe 13-14,67
+src/__tests__/theme-token-order.test.ts
+  s_c3dfc021d79323::t_81c96d8a4ebd1b 4
+DESIGN.md
+  s_c3dfc021d79323::t_84c6400db2d1a8 56,63
+src/test-helpers/theme-css.ts
+  s_c3dfc021d79323::t_81c96d8a4ebd1b 6
+src/components/compare-region/__tests__/compare-region-command-bar.test.tsx
+  s_c3dfc021d79323::t_41883647d1792f 128
+src/components/ui/navigation-menu.tsx
+  s_c3dfc021d79323::t_08d1c5e17d342b 65
+src/components/detail-panel/panel-band.tsx
+  s_c3dfc021d79323::t_41883647d1792f 10
+src/styles/__tests__/themes.test.ts
+  s_c3dfc021d79323::t_fd9b23ccb82691 4-5,11-12
+src/components/search/__a11y__/option-selects.a11y.test.tsx
+  s_c3dfc021d79323::t_1c103d564d7abe 17-19,21,219
+src/__tests__/theme-contrast.test.ts
+  s_c3dfc021d79323::t_2c24e2076a6b95 116,952
+  s_c3dfc021d79323::t_3363a1552677e1 872-873
+  s_c3dfc021d79323::t_0312a4cacac03e 1030
+src/hooks/__tests__/use-applied-theme.test.tsx
+  s_c3dfc021d79323::t_08d1c5e17d342b 20,22
+src/components/navbars/__tests__/theme-menu-options.test.tsx
+  s_c3dfc021d79323::t_c6089369299563 46-47,51,53,55-56,60,62,64-65,68-69,84,93,96
+  s_c3dfc021d79323::t_5afe1dbb6481b8 83
+docs/architecture.md
+  s_c3dfc021d79323::t_de059ebd99c5ce 380,464,467,529,531
+src/lib/phylogeny/__tests__/archaeopteryx.test.ts
+  s_c3dfc021d79323::t_08d1c5e17d342b 179
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "57681c9828b02e571bc7244cf5297c44b25e2df0",
+  "prompts": {},
+  "sessions": {
+    "s_c3dfc021d79323": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d15bafbd-d7b8-4ca3-9fd5-42b52289d6bd",
+        "model": "unknown"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

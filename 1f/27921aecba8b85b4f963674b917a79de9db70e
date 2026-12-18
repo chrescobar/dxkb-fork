@@ -1,0 +1,63 @@
+src/hooks/services/workspace/use-workspace-action-dispatch.ts
+  s_87143cf73e16a8::t_88d7d45755b345 130-136
+src/components/workspace/__tests__/delete-confirm-folder-check.test.tsx
+  s_87143cf73e16a8::t_2ebc4a2ea9e014 91
+src/components/workspace/share-dialog.tsx
+  s_87143cf73e16a8::t_d0f3b663898e3c 202-208,282,284-289,299
+  s_87143cf73e16a8::t_6fbc7f2b830e33 300,307-308
+  s_87143cf73e16a8::t_0d90cc1ef3e4ca 1-201,209-281,283,290-298,301-306,309-402
+src/components/workspace/lazy-workspace-dialogs.tsx
+  s_87143cf73e16a8::t_88d7d45755b345 10,20,58-68
+  s_87143cf73e16a8::t_8de9990b29cdda 69-72
+src/hooks/services/workspace/__tests__/use-workspace-action-dispatch.test.tsx
+  s_87143cf73e16a8::t_96d7a726a8d624 131-141,173-184
+  s_87143cf73e16a8::t_234ebe4bfc7407 185-189
+src/components/workspace/__tests__/workspace-dialogs.test.tsx
+  s_87143cf73e16a8::t_326ebbffa073f7 14,38,43,51,62-65,100-101,103-108,125-134,150,181-189,222,235-243,255-261,320-343,435,450
+src/components/workspace/workspace-dialogs.tsx
+  s_87143cf73e16a8::t_88d7d45755b345 14,28,38,119-124
+  s_87143cf73e16a8::t_e92c004efdaa4f 125-126
+src/components/workspace/workspace-browser.tsx
+  s_87143cf73e16a8::t_88d7d45755b345 107-108,198,570
+src/components/workspace/__tests__/workspace-browser-dialog-chunks.test.tsx
+  s_87143cf73e16a8::t_f79ddec2dae62f 11,159,168-169,176-177,179-182,204-205,347-367
+  s_87143cf73e16a8::t_087e01115411cb 16,89,109,135-138,160-167,170-175,183,368
+  s_87143cf73e16a8::t_34cef2832e39ce 369
+src/components/workspace/share-members-list.tsx
+  s_87143cf73e16a8::t_6ed6c5dcec03d7 82
+  s_87143cf73e16a8::t_be75368ae9f2a5 55,57-59
+  s_87143cf73e16a8::t_1dfe021e101884 1-54,56,60-81,84-147
+  s_87143cf73e16a8::t_b50eed22735877 83
+src/components/workspace/use-share-workspace.ts
+  s_87143cf73e16a8::t_7f88f97778f754 1-21
+src/components/workspace/__tests__/share-dialog.test.tsx
+  s_87143cf73e16a8::t_83b510cc4cc73b 440
+  s_87143cf73e16a8::t_5fe384244b6650 457-458
+  s_87143cf73e16a8::t_2ebc4a2ea9e014 391
+  s_87143cf73e16a8::t_33a48bd692e4c2 2-66,68-82,93-100,104-133,135-389,459-460
+  s_87143cf73e16a8::t_e828a836c0326c 428
+  s_87143cf73e16a8::t_0d1e2e6daf7fea 390,392-427,429-439,441-456
+  s_87143cf73e16a8::t_89ef17d6e61714 1,67,83-92,101-103,134
+src/components/workspace/__tests__/workspace-dialogs-lazy-imports.test.ts
+  s_87143cf73e16a8::t_96d7a726a8d624 9,12
+src/contexts/workspace-dialog-context.tsx
+  s_87143cf73e16a8::t_88d7d45755b345 16,45,69-70
+src/components/workspace/__tests__/use-share-workspace.test.tsx
+  s_87143cf73e16a8::t_11df956dd3fc7a 1-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1f27921aecba8b85b4f963674b917a79de9db70e",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

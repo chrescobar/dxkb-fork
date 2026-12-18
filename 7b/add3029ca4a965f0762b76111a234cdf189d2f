@@ -1,0 +1,21 @@
+docs/architecture.md
+  s_8d35c3f0c310b7::t_36aa2b009a1c14 274
+e2e/fixtures/overrides/workspace.ts
+  s_8d35c3f0c310b7::t_4d54b579b09011 338-346
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "7badd3029ca4a965f0762b76111a234cdf189d2f",
+  "prompts": {},
+  "sessions": {
+    "s_8d35c3f0c310b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2192c13d-d805-45e8-9c06-3147b83bf564",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

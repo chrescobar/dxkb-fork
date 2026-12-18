@@ -1,0 +1,33 @@
+src/lib/data-api/__tests__/join-too-broad.test.ts
+  s_11d598a41b0cf0::t_27394ea46e5b7a 1-5
+  s_11d598a41b0cf0::t_8ded29fd759a71 6-41
+src/lib/data-api/__tests__/repository-upstream-failures.test.ts
+  s_11d598a41b0cf0::t_b59a5637fe468e 163,165-169,171,173-201
+  s_11d598a41b0cf0::t_a9822cad98f9b4 134
+  s_11d598a41b0cf0::t_d3acc5c677bcf2 164,170
+src/lib/data-api/repository.ts
+  s_11d598a41b0cf0::t_0f1208f9815327 30-35
+  s_11d598a41b0cf0::t_dbf52ab148d8e9 69-70
+  s_11d598a41b0cf0::t_b8f6611d9e0d15 1016-1026
+  s_11d598a41b0cf0::t_1285f5ab9d67d0 75,79,1027
+src/lib/data-api/join-too-broad.ts
+  s_11d598a41b0cf0::t_acc247fe706700 1-37
+src/lib/data-api/route-errors.ts
+  s_11d598a41b0cf0::t_f74ba065856c47 26
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "59955e98fbde25fdc16bb4752aa6fecf36936463",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

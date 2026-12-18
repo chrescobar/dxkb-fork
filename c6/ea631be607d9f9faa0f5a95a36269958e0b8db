@@ -1,0 +1,68 @@
+docs/a11y-manual-checklist.md
+  s_c3dfc021d79323::t_5222a906c2481e 79
+src/components/navbars/__tests__/theme-menu-options.test.tsx
+  s_c3dfc021d79323::t_dab6477bd86159 174-227
+  s_c3dfc021d79323::t_1ed6ef430b3d2c 7-8,31,36,39,48,58-62,96-173,228-251
+  s_c3dfc021d79323::t_17cb9aecc637b9 252
+e2e/README.md
+  s_c3dfc021d79323::t_fc50f8502d24ea 219
+  s_c3dfc021d79323::t_5222a906c2481e 57
+  s_c3dfc021d79323::t_88d78a7ac356fb 220
+playwright.a11y.config.ts
+  s_c3dfc021d79323::t_54498ba1f0d86d 45
+e2e/tests/theme-system.spec.ts
+  s_c3dfc021d79323::t_768765a19452eb 1-13,15-68,70-88,90-100,102-105,107-108,110-120,122-123,125-129
+  s_c3dfc021d79323::t_9a435efee96b98 14,69,89,101,106,109,121,124
+src/hooks/use-follow-system.ts
+  s_c3dfc021d79323::t_8e6de783798ddc 1-21
+src/components/navbars/__tests__/user-avatar-theme-submenu.test.tsx
+  s_c3dfc021d79323::t_1ed6ef430b3d2c 5,85,92-100
+  s_c3dfc021d79323::t_a84fd52248882a 101-102
+AGENTS.md
+  s_c3dfc021d79323::t_9cd21296f00eaa 149
+src/components/navbars/theme-menu-options.tsx
+  s_c3dfc021d79323::t_13722004d39899 4,10-14,20,26-33,45-47
+  s_c3dfc021d79323::t_38157dae0d6168 48
+src/components/__tests__/theme-provider.test.tsx
+  s_c3dfc021d79323::t_528727b320cbcb 1-2,5-6,32,34-53,62,66-77,79-101,103,105-108,111-112,114-139,141-163,167-273,275
+  s_c3dfc021d79323::t_eba118261933b4 22-24
+  s_c3dfc021d79323::t_fc50f8502d24ea 7,274
+  s_c3dfc021d79323::t_53ce7bda99b1fa 18-19,25-26,31
+  s_c3dfc021d79323::t_c0b9ec746cf25b 33
+e2e/pages/theme-switcher.ts
+  s_c3dfc021d79323::t_768765a19452eb 23-24,26-30,32-35,48
+  s_c3dfc021d79323::t_9688d06708900c 3-4,13,25,31,36-47
+e2e/a11y/README.md
+  s_c3dfc021d79323::t_5222a906c2481e 71
+docs/architecture.md
+  s_c3dfc021d79323::t_cc70feb94a5ae2 532
+  s_c3dfc021d79323::t_b8c9f8080402d3 529,538
+  s_c3dfc021d79323::t_583a240f59f310 530
+  s_c3dfc021d79323::t_7e92ec04fbe7b2 531
+  s_c3dfc021d79323::t_944c3aec438a32 562
+src/components/theme-provider.tsx
+  s_c3dfc021d79323::t_88d1c0689b3bab 6,8,11,19,26,30,38-40,42-48,51-58,63,69,71-78,83,104-127
+  s_c3dfc021d79323::t_b66ac6595bb7c0 128-130
+src/styles/themes.ts
+  s_c3dfc021d79323::t_8e6de783798ddc 31-33
+playwright.config.ts
+  s_c3dfc021d79323::t_54498ba1f0d86d 41
+src/components/ui/__a11y__/dropdown-menu.a11y.test.tsx
+  s_c3dfc021d79323::t_dab6477bd86159 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c6ea631be607d9f9faa0f5a95a36269958e0b8db",
+  "prompts": {},
+  "sessions": {
+    "s_c3dfc021d79323": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d15bafbd-d7b8-4ca3-9fd5-42b52289d6bd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+src/lib/services/workspace/__tests__/share-rules.test.ts
+  s_87143cf73e16a8::t_f517c50985a3c6 141-157
+  s_87143cf73e16a8::t_1cafe79da10297 134,158
+src/lib/services/workspace/share-rules.ts
+  s_87143cf73e16a8::t_778b49588dd967 79-82
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "050419ef88710856cd4257feb375830909648527",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

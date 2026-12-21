@@ -1,0 +1,45 @@
+src/hooks/services/__tests__/use-rcsb-entry-ids.test.tsx
+  s_06f9b8f716dbc6::t_d35b26b3cf8a2a 355-364,366-367,369-381
+src/components/phylogeny/__tests__/bacterial-phylogeny-panel.test.tsx
+  s_06f9b8f716dbc6::t_c3096bb444212a 11
+e2e/tests/organisms/archaeopteryx.spec.ts
+  s_06f9b8f716dbc6::t_99e36b1436abfb 33-34,44-47,49,51-52,227-228
+  s_06f9b8f716dbc6::t_5d6c30e357a282 233
+src/components/services/__tests__/rcsb-entry-id-input.test.tsx
+  s_06f9b8f716dbc6::t_6854db93e980bd 330,350,352-358,360-365,369,371-376,378,380,384
+  s_06f9b8f716dbc6::t_d6e575bf73eba0 334,336
+  s_06f9b8f716dbc6::t_ed95469567bb1c 331-333,335,337-349
+  s_06f9b8f716dbc6::t_781e59ae476a62 327-329
+  s_06f9b8f716dbc6::t_387473b83d1ca7 351
+e2e/tests/services/rcsb-entry-ids.spec.ts
+  s_06f9b8f716dbc6::t_7eff84218d0d07 74-84
+  s_06f9b8f716dbc6::t_9143460a2cb7a5 65-66,69,71
+src/lib/e2e-fixtures/rcsb-entry-ids.ts
+  s_06f9b8f716dbc6::t_370e257378e81f 1-2
+e2e/pages/service-form-page.ts
+  s_3416d5f96c9706::t_a0a84db8bf6104 47-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "00f011b304129c53eb2da4b3ed3b7816aba60285",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_3416d5f96c9706": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-ae0f73aa48496362a",
+        "model": "unknown"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

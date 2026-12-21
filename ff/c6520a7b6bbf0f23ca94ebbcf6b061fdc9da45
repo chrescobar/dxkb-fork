@@ -1,0 +1,47 @@
+src/app/services/(protein-tools)/meta-cats/__tests__/page-reset-race.test.tsx
+  s_a1be26ee440285::t_332ed509d68fb9 1-184
+src/app/services/(protein-tools)/meta-cats/page.tsx
+  s_a1be26ee440285::t_ebc5628633161c 162
+  s_a1be26ee440285::t_8fa263d5b9743b 622,624
+  s_a1be26ee440285::t_8fa16d16b2aff6 173
+  s_a1be26ee440285::t_e89ddaadc47226 5-8
+  s_a1be26ee440285::t_568ab64f1d2bc1 94-143,295,327,329
+  s_a1be26ee440285::t_374056b709bcb4 292-294
+  s_a1be26ee440285::t_1fe81b69148869 296-298,324-326
+  s_a1be26ee440285::t_5bc6bbeccc20f2 328
+  s_b3767b7f9de5fe::t_dcf4b650088401 271,284,286-291,299-323
+docs/architecture.md
+  s_38ff4e46935429::t_f1dd41f348818b 489
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ffc6520a7b6bbf0f23ca94ebbcf6b061fdc9da45",
+  "prompts": {},
+  "sessions": {
+    "s_38ff4e46935429": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a640c813a287500c9",
+        "model": "unknown"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_b3767b7f9de5fe": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a94abced9a9c3ef82",
+        "model": "unknown"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

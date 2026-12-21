@@ -1,0 +1,30 @@
+src/lib/forms/(genomics)/blast/blast-form-schema.ts
+  s_a1be26ee440285::t_5e7121871f929d 115-118
+  s_06f9b8f716dbc6::t_bfb15bf8c3c943 48-50
+src/lib/forms/(genomics)/blast/__tests__/blast-form-schema.test.ts
+  s_a1be26ee440285::t_b773a92e65ccba 123-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f5c60d692558b2df9139787c39e2e01e6a1c30fb",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

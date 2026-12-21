@@ -1,0 +1,38 @@
+src/components/footers/footer.tsx
+  s_c3dfc021d79323::t_47257b3033b708 41
+src/components/navbars/__tests__/desktop-navbar-data.test.tsx
+  s_c3dfc021d79323::t_47257b3033b708 9,56,69-99,112-120
+src/components/navbars/mobile-sheet-navigation.tsx
+  s_c3dfc021d79323::t_47257b3033b708 19,45
+src/components/footers/__tests__/footer.test.tsx
+  s_c3dfc021d79323::t_47257b3033b708 41-48
+docs/architecture.md
+  s_c3dfc021d79323::t_47257b3033b708 536
+src/components/navbars/navbar-links.ts
+  s_c3dfc021d79323::t_47257b3033b708 18,48,55,405
+src/components/navbars/__tests__/desktop-navbar-resources.test.tsx
+  s_c3dfc021d79323::t_47257b3033b708 100-112
+src/components/navbars/__tests__/mobile-sheet-navigation.test.tsx
+  s_c3dfc021d79323::t_47257b3033b708 8,61,77-98,217-229
+  s_c3dfc021d79323::t_15bce4cf0b66fa 230
+src/components/navbars/__tests__/navbar-links.test.ts
+  s_c3dfc021d79323::t_47257b3033b708 8,27-31,37,44-51
+src/components/navbars/desktop-navbar.tsx
+  s_c3dfc021d79323::t_47257b3033b708 10,106
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "95892e45782b6b8a55435464daa957f2244c012f",
+  "prompts": {},
+  "sessions": {
+    "s_c3dfc021d79323": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d15bafbd-d7b8-4ca3-9fd5-42b52289d6bd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

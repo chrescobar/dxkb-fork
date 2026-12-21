@@ -1,0 +1,25 @@
+src/app/services/(genomics)/blast/__tests__/page-view-results.test.tsx
+  s_a1be26ee440285::t_9e1f8a2960df4a 10,49,69,86,90,95-102,200-249
+src/app/services/(genomics)/blast/page.tsx
+  s_a1be26ee440285::t_97d366d64c5898 136-137
+src/lib/forms/(genomics)/blast/__tests__/blast-form-schema.test.ts
+  s_a1be26ee440285::t_7540755e41586e 90-132
+src/lib/forms/(genomics)/blast/blast-form-schema.ts
+  s_a1be26ee440285::t_bef8d2abf4c19d 2,48,113-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "30f2738108054924f8ec1cf1c00945f4121654a2",
+  "prompts": {},
+  "sessions": {
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

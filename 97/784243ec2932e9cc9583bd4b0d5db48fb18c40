@@ -1,0 +1,39 @@
+src/components/organisms/overview-chart-visibility/__tests__/lazy-chart-visibility-menu.test.tsx
+  s_a1be26ee440285::t_7e07ecf8ceae44 1-28
+src/components/organisms/metadata-distributions/metadata-distributions.tsx
+  s_06f9b8f716dbc6::t_f97c7650e0080e 21,251
+src/components/organisms/metadata-distributions/__tests__/metadata-distributions.test.tsx
+  s_06f9b8f716dbc6::t_f97c7650e0080e 49-59
+src/components/organisms/__tests__/overview-lazy-imports.test.ts
+  s_06f9b8f716dbc6::t_69ff1d10b840de 8,11,28,31-32,42
+e2e/pages/taxon-page.ts
+  s_06f9b8f716dbc6::t_63d36ad6e4be8d 85
+src/components/organisms/overview-chart-visibility/lazy-chart-visibility-menu.tsx
+  s_06f9b8f716dbc6::t_f97c7650e0080e 1-24
+docs/architecture.md
+  s_06f9b8f716dbc6::t_52b0c491b09fdd 425
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "97784243ec2932e9cc9583bd4b0d5db48fb18c40",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

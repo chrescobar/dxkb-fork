@@ -1,0 +1,87 @@
+src/components/navbars/__tests__/desktop-navbar-data.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 1-80
+src/components/ui/__a11y__/dropdown-menu.a11y.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 44
+AGENTS.md
+  s_11d598a41b0cf0::t_7033e4afd92b7b 81,141
+src/__tests__/graph-notice-contrast.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 124-127,137
+src/components/navbars/__tests__/mobile-sheet-navigation.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 35,53,57,59
+e2e/pages/command-palette.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 24-26,36,41-42,49-57
+public/auspice-dark.css
+  s_11d598a41b0cf0::t_7033e4afd92b7b 14,20-21,29-30
+src/app/globals.css
+  s_11d598a41b0cf0::t_7033e4afd92b7b 834-835
+src/components/navbars/__tests__/user-avatar-theme-submenu.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 76,101,105-110,112,132,140,150-153
+e2e/tests/header-hover-contrast.spec.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 47
+src/app/advanced-search/influenza/__a11y__/search-type-chips.a11y.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 13-14,67
+src/components/ui/navigation-menu.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 65
+src/styles/themes.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 1
+src/components/compare-region/__tests__/compare-region-command-bar.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 128
+src/components/ui/button-variants.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 10,19,48
+src/__tests__/theme-token-order.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 4
+src/lib/phylogeny/__tests__/archaeopteryx.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 179
+src/components/__tests__/theme-provider.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 54,56
+docs/architecture.md
+  s_11d598a41b0cf0::t_7033e4afd92b7b 380,464,467,529-531
+src/components/interactions/graph-truncation-notice.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 31
+src/components/navbars/desktop-navbar.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 97,99
+src/components/navbars/theme-menu-options.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 10,14,17-23,25-33
+src/test-helpers/theme-css.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 6
+DESIGN.md
+  s_11d598a41b0cf0::t_7033e4afd92b7b 56,63
+e2e/README.md
+  s_11d598a41b0cf0::t_7033e4afd92b7b 337
+src/components/navbars/__tests__/theme-menu-options.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 46-47,51,53,55-56,60,62,64-65,68-69,83-84,93,96
+src/components/navbars/mobile-sheet-navigation.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 5,44,49,121-122,126
+src/__tests__/theme-contrast.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 116,891-892,970-971,1049
+src/app/advanced-search/influenza/influenza-search-chips.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 14
+src/components/search/__a11y__/option-selects.a11y.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 17-19,21,219
+src/components/detail-panel/panel-band.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 10
+.claude/rules/testing.md
+  s_11d598a41b0cf0::t_7033e4afd92b7b 87
+src/styles/__tests__/themes.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 4-5,11-12
+src/components/ui/__tests__/button-variants.test.ts
+  s_11d598a41b0cf0::t_7033e4afd92b7b 54-55
+src/hooks/__tests__/use-applied-theme.test.tsx
+  s_11d598a41b0cf0::t_7033e4afd92b7b 20,22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "43fb3b45b793af2f7b41885e3ba1ec07421e5d40",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

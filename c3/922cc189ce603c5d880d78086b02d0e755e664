@@ -1,0 +1,19 @@
+e2e/tests/theme-system.spec.ts
+  s_c3dfc021d79323::t_c443cfcfe89dab 66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c3922cc189ce603c5d880d78086b02d0e755e664",
+  "prompts": {},
+  "sessions": {
+    "s_c3dfc021d79323": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d15bafbd-d7b8-4ca3-9fd5-42b52289d6bd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

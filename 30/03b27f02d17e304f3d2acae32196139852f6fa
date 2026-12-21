@@ -1,0 +1,23 @@
+e2e/README.md
+  s_2b36c57d7fac7b::t_c4d758044cd72c 337
+e2e/pages/command-palette.ts
+  s_2b36c57d7fac7b::t_3077a018d906af 41-42
+  s_2b36c57d7fac7b::t_c3060be6e03c66 24-26
+  s_2b36c57d7fac7b::t_e3058888e5b50d 36,49-57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3003b27f02d17e304f3d2acae32196139852f6fa",
+  "prompts": {},
+  "sessions": {
+    "s_2b36c57d7fac7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2d66b707-dc7d-4972-8615-ed3091cd2cc5",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

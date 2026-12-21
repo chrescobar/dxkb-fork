@@ -1,0 +1,44 @@
+src/lib/services/organisms/__tests__/phylogeny.test.ts
+  s_06f9b8f716dbc6::t_405dc7c910bacb 86-107
+src/lib/phylogeny/archaeopteryx.ts
+  s_06f9b8f716dbc6::t_da613b3157c488 65-69,72,80
+vitest.config.mts
+  s_06f9b8f716dbc6::t_c1064bd6cc115f 8-15
+src/components/phylogeny/__tests__/bacterial-phylogeny-panel.test.tsx
+  s_06f9b8f716dbc6::t_7051111559f140 6,15-23,56,101-129
+  s_06f9b8f716dbc6::t_1506c9d091a2be 130
+src/lib/services/organisms/phylogeny.ts
+  s_06f9b8f716dbc6::t_8c75005be3c2e8 173
+  s_06f9b8f716dbc6::t_79c4c4ccedbb17 146
+src/components/phylogeny/use-phylogeny-data.ts
+  s_06f9b8f716dbc6::t_b474d1a855007e 5,16-17
+docs/phylogeny-integration.md
+  s_06f9b8f716dbc6::t_b3ff83d7010f73 15
+src/lib/phylogeny/__tests__/archaeopteryx.test.ts
+  s_06f9b8f716dbc6::t_6cce94cd7c6d42 143-175
+src/components/phylogeny/__tests__/viral-phylogeny-panel.test.tsx
+  s_06f9b8f716dbc6::t_a4bf18de4a8478 1-3,7-12,139-159,229
+e2e/pages/archaeopteryx-page.ts
+  s_06f9b8f716dbc6::t_03d7bef6a3cec0 34-35,37-40,44-49
+  s_06f9b8f716dbc6::t_c258baa6d4830d 50
+src/components/phylogeny/viral-phylogeny-panel.tsx
+  s_06f9b8f716dbc6::t_42658ae7bdbe18 10,92-97
+e2e/tests/organisms/archaeopteryx.spec.ts
+  s_06f9b8f716dbc6::t_42af1428cd3025 216-241
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c623af8c7f39a7d77833368ab736598df1946a59",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

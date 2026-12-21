@@ -1,0 +1,28 @@
+e2e/README.md
+  s_06f9b8f716dbc6::t_b3ff83d7010f73 50
+e2e/pages/service-form-page.ts
+  s_06f9b8f716dbc6::t_b635cc869aa4e6 47-56
+  s_06f9b8f716dbc6::t_3b69ba7b327829 42-46
+docs/architecture.md
+  s_06f9b8f716dbc6::t_9c885f347731b4 61,100,105,497
+e2e/tests/services/rcsb-entry-ids.spec.ts
+  s_06f9b8f716dbc6::t_3bc1f83ec05813 47,66
+  s_06f9b8f716dbc6::t_bffa9c969a4052 1-46,48-60,63-64,68-86
+  s_06f9b8f716dbc6::t_7eff84218d0d07 61-62,65,67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "26921eb490f6ccc199fe5b1bce04b26430d91415",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

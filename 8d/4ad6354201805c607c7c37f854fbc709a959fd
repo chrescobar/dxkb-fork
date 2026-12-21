@@ -1,0 +1,42 @@
+e2e/README.md
+  s_06f9b8f716dbc6::t_9effea189c799a 96,111
+.env.e2e.test
+  s_06f9b8f716dbc6::t_200d51f874d110 66-70
+e2e/fixtures/overrides/index.ts
+  s_06f9b8f716dbc6::t_84629e8a56a371 125-126
+  s_06f9b8f716dbc6::t_19cf58b3f14042 39
+src/app/api/e2e-mock/[...path]/route.ts
+  s_06f9b8f716dbc6::t_9b9924937a8c3a 1051-1052
+  s_06f9b8f716dbc6::t_a7ae515b040e85 29
+  s_06f9b8f716dbc6::t_4ebe617e3b99d9 1053
+src/lib/e2e-fixtures/rcsb-entry-ids.ts
+  s_06f9b8f716dbc6::t_9a2f4440de5ded 1-2
+src/app/api/e2e-mock/[...path]/__tests__/route.test.ts
+  s_06f9b8f716dbc6::t_216fa6f486b829 144-150
+  s_06f9b8f716dbc6::t_d17819c6900fc5 11
+  s_06f9b8f716dbc6::t_97b2788e28c14e 151-152
+e2e/fixtures/overrides/catchall.ts
+  s_06f9b8f716dbc6::t_ff2a127ec1ac46 97-104,106
+e2e/tests/services/workspace-file-picker.spec.ts
+  s_06f9b8f716dbc6::t_d950f3027afdc5 163-164
+  s_06f9b8f716dbc6::t_33d62d6d1c4907 14
+  s_06f9b8f716dbc6::t_c31b3d372e775e 166,173
+src/app/api/e2e-mock/[...path]/__tests__/rcsb-entry-ids-transport.test.ts
+  s_06f9b8f716dbc6::t_64a3295fe29587 1-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8d4ad6354201805c607c7c37f854fbc709a959fd",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

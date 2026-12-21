@@ -1,0 +1,21 @@
+src/hooks/services/jobs/__tests__/use-job-detail.test.tsx
+  s_a1be26ee440285::t_07bcc2fe8848f3 4-7,9,338-360
+src/hooks/services/jobs/use-job-detail.ts
+  s_a1be26ee440285::t_58de2bfe5d370a 25-28,30,66-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5d5ef783309e5f53c7f20abae4c50a42fa9ce098",
+  "prompts": {},
+  "sessions": {
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

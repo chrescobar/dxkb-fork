@@ -1,0 +1,23 @@
+src/hooks/views/__tests__/use-narrowing-taxa.test.tsx
+  s_11d598a41b0cf0::t_73aa43f317b4f8 88-114
+src/hooks/views/use-narrowing-taxa.ts
+  s_11d598a41b0cf0::t_73aa43f317b4f8 14,20,60
+docs/architecture.md
+  s_11d598a41b0cf0::t_355710ffa22638 522
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05da7f28ae774b7c0283adce64577c5162632387",
+  "prompts": {},
+  "sessions": {
+    "s_11d598a41b0cf0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d8f51310-00f7-4b4f-9306-441c95f00dae",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

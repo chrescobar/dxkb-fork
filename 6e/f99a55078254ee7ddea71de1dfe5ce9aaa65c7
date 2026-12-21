@@ -1,0 +1,35 @@
+src/components/workspace/use-share-workspace.ts
+  s_87143cf73e16a8::t_71a9ba6ef8d9eb 19-22
+docs/architecture.md
+  s_87143cf73e16a8::t_c20e6b77c3c107 96,281
+src/app/api/e2e-mock/[...path]/__tests__/route.test.ts
+  s_87143cf73e16a8::t_2dc1c7000ec5ae 1027-1053
+src/app/api/e2e-mock/[...path]/identity.ts
+  s_87143cf73e16a8::t_a48366d974c96b 75-79
+  s_87143cf73e16a8::t_2dc1c7000ec5ae 66-67
+src/components/workspace/share-dialog.tsx
+  s_87143cf73e16a8::t_32b6209c47ea69 87,114-115,163-168
+  s_87143cf73e16a8::t_71a9ba6ef8d9eb 156-162,169-171,191,297,420
+src/components/workspace/__tests__/share-dialog.test.tsx
+  s_87143cf73e16a8::t_32b6209c47ea69 361
+  s_87143cf73e16a8::t_3bddea02d138ed 330-332,336-360,362-381
+  s_87143cf73e16a8::t_c87ff9bf391b3f 382
+src/components/workspace/__tests__/use-share-workspace.test.tsx
+  s_87143cf73e16a8::t_3bddea02d138ed 3,57,76-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6ef99a55078254ee7ddea71de1dfe5ce9aaa65c7",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

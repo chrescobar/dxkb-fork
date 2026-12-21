@@ -1,0 +1,41 @@
+src/app/api/rcsb/entry-ids/route.ts
+  s_06f9b8f716dbc6::t_b3ff83d7010f73 32
+src/hooks/services/use-rcsb-entry-ids.ts
+  s_06f9b8f716dbc6::t_979dc0b93c9dfa 71-84,88-90
+  s_06f9b8f716dbc6::t_656b2ce9f40372 93
+  s_06f9b8f716dbc6::t_9ba01df8681fb2 3,10,53-54,58
+  s_06f9b8f716dbc6::t_a81f8e62ccd69a 55-56
+  s_06f9b8f716dbc6::t_67fb346f2e8622 57,59-70,91-92
+src/components/services/__tests__/rcsb-entry-id-input.test.tsx
+  s_06f9b8f716dbc6::t_6854db93e980bd 315-316
+  s_06f9b8f716dbc6::t_5173aee947c2ba 9-10,243,246-274,277-307,311-314,317-322
+  s_06f9b8f716dbc6::t_d6e575bf73eba0 308-309
+  s_06f9b8f716dbc6::t_46a51d1d002082 323
+e2e/tests/services/rcsb-entry-ids.spec.ts
+  s_06f9b8f716dbc6::t_3bc1f83ec05813 44-47
+  s_06f9b8f716dbc6::t_1fc64db10bebe7 51,69,72,80
+src/hooks/services/__tests__/use-rcsb-entry-ids.test.tsx
+  s_06f9b8f716dbc6::t_6e6f5adde5ceae 29-39,237,266-303,306-307
+  s_06f9b8f716dbc6::t_c5f3778c8b2a84 258-265
+  s_06f9b8f716dbc6::t_58835b0b768f14 9-10,13-16,22-24,40-56,166,175-236,238-257
+docs/phylogeny-integration.md
+  s_06f9b8f716dbc6::t_a6e8b353bf6bee 15
+e2e/README.md
+  s_06f9b8f716dbc6::t_fd19dcc6c43393 50
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "05da8c9dfe8fcc05cc46de421ae1f46d06e69eb7",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

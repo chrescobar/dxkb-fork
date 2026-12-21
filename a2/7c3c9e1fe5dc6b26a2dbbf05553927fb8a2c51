@@ -1,0 +1,63 @@
+src/components/shared/__tests__/lazy-calendar-imports.test.ts
+  s_a1be26ee440285::t_e18ef14a071561 1-41
+src/components/shared/lazy-calendar.tsx
+  s_06f9b8f716dbc6::t_71866979d63929 1-18
+src/components/jobs/jobs-date-filter.tsx
+  s_06f9b8f716dbc6::t_71866979d63929 6
+  s_06f9b8f716dbc6::t_348f819ed9883d 21
+src/lib/influenza-search/__tests__/url-state.test.ts
+  s_06f9b8f716dbc6::t_0c626236f59fbf 445-456
+src/__tests__/classic-zod-imports.test.ts
+  s_06f9b8f716dbc6::t_cd8edf0de11814 14
+src/lib/influenza-search/url-state.ts
+  s_06f9b8f716dbc6::t_a743d87b63437f 6
+  s_06f9b8f716dbc6::t_7a170fe9a05f54 223-224,226-228,232,235-246
+src/app/advanced-search/influenza/influenza-search-sections.tsx
+  s_06f9b8f716dbc6::t_96c1e37af20b5f 13,31,353,360
+e2e/pages/influenza-search-page.ts
+  s_06f9b8f716dbc6::t_6936cdd79a4df8 120-125
+e2e/tests/influenza-search.spec.ts
+  s_06f9b8f716dbc6::t_6936cdd79a4df8 108-114
+src/lib/__tests__/local-date.test.ts
+  s_06f9b8f716dbc6::t_770b17b5081cec 1-16
+src/lib/local-date.ts
+  s_06f9b8f716dbc6::t_2d18f41f24b0bb 1-8
+docs/architecture.md
+  s_06f9b8f716dbc6::t_219a9081cfd26e 325,466,514
+src/app/advanced-search/influenza/__tests__/flu-date-field.test.tsx
+  s_06f9b8f716dbc6::t_b9e0954f736832 17-18
+src/components/jobs/__tests__/jobs-browser.test.tsx
+  s_06f9b8f716dbc6::t_cc2d7d80fd4011 29
+src/components/jobs/__tests__/jobs-date-filter.test.tsx
+  s_06f9b8f716dbc6::t_a45a195fb4e0b7 4
+src/components/jobs/jobs-browser.tsx
+  s_06f9b8f716dbc6::t_fbd486d03b8e63 102
+src/lib/jobs/external-runs.ts
+  s_06f9b8f716dbc6::t_4b68fa2f1ece3c 3
+src/lib/jobs/jobs-url-state.ts
+  s_06f9b8f716dbc6::t_3a43fa0707c479 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a27c3c9e1fe5dc6b26a2dbbf05553927fb8a2c51",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

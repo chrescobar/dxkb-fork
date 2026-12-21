@@ -1,0 +1,233 @@
+src/contexts/workspace-dialog-context.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 16,45,69-70
+src/lib/api/upstream-failure.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 52,94-95
+src/lib/services/workspace/share-rules.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-91
+src/lib/taxon-view/__tests__/narrowing-display.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-85
+src/lib/users/user-search.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-60
+e2e/README.md
+  s_c3dfc021d79323::t_84473ccae0dea8 340
+src/components/views/scope-too-broad-panel.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-59
+src/components/workspace/__tests__/workspace-browser-rendering.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 16-19,420-421,433,439-461,1339-1464
+  s_c3dfc021d79323::t_0b8ae1e14b1f35 1465
+src/components/errors/error-status-line.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-16
+src/app/api/e2e-mock/[...path]/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 24,953-1085
+  s_c3dfc021d79323::t_08107826a9dc3f 1086-1087
+src/app/api/e2e-mock/[...path]/identity.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 56-109
+src/components/views/scope-narrowing-chooser.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-177
+src/components/workspace/__tests__/workspace-browser-dialog-chunks.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 11,16,89,109,135-138,159-177,179-183,204-205,347-368
+  s_c3dfc021d79323::t_31cfe3598a7b19 369
+src/lib/services/workspace/workspace-repository.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 17,72-73
+  s_c3dfc021d79323::t_6943353cc3f5d5 74
+e2e/tests/workspace-rail.spec.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 4-5,39-120,122,138,165-193
+src/components/workspace/workspace-browser.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 107-108,198,528,569,585
+src/components/views/__tests__/resource-collection.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 3,9,46-47,223-227,2106,2163-2164,2194,2204-2205,2207,2385-2539
+src/components/workspace/__tests__/delete-confirm-folder-check.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 91
+src/components/workspace/__tests__/workspace-dialogs.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 14,38,43,51,62-65,100-101,103-108,125-134,150,181-189,222,235-243,255-261,320-343,435,450
+src/components/workspace/__tests__/use-share-workspace.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-81
+src/components/views/resource-collection.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 7-12,216-217,249,267,796-798,810-812,852-853,855-860,863,866,974,976-985
+src/components/workspace/workspace-browser-presentation.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 36,65,71,96
+e2e/pages/index.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 5
+src/lib/api/__tests__/query-retry.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 19-36
+src/components/workspace/workspace-dialogs.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 14,28,38,119-124
+  s_c3dfc021d79323::t_583be5945334d7 125-126
+e2e/fixtures/overrides/workspace.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 5,86-162,171,229-233,341,344-353,570-610,653
+src/components/views/scope-narrowing-parts.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-339
+src/components/views/__tests__/collection-error-callout.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-127
+src/components/workspace/__tests__/workspace-panel.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 479,481
+src/lib/data-api/__tests__/repository-upstream-failures.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 134,149,164-174,176-268,458-504
+  s_c3dfc021d79323::t_fae6c110807275 505
+src/components/workspace/__tests__/workspace-action-bar.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 8,93-105,134-138,175-182,240,248-312,379
+src/hooks/services/workspace/__tests__/use-workspace-action-dispatch.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 131-141,173-184
+  s_c3dfc021d79323::t_81951abb3ee409 185-189
+src/components/workspace/__tests__/workspace-dialogs-lazy-imports.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 9,12
+src/lib/data-api/repository.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 32-37,70-77,79-82,87,91-101,103,1031-1047,1089-1092
+src/components/shared/grid/ghost-rows.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-171
+src/lib/data-api/route-errors.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 14-16,27-33
+e2e/tests/header-hover-contrast.spec.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 47
+src/components/shared/__tests__/ghost-rows.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-65
+src/__tests__/theme-contrast.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 248-266,970
+src/lib/data-api/join-too-broad.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-37
+src/components/views/collection-error-callout.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-94
+src/lib/services/workspace/adapters/__tests__/http-workspace-repository.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 38-41,872-967
+  s_c3dfc021d79323::t_787fa97d91f3fb 968
+src/components/workspace/lazy-workspace-dialogs.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 10,20,58-68
+  s_c3dfc021d79323::t_41444da5065998 69-72
+src/test-helpers/__tests__/in-memory-workspace-repository.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 95-165
+AGENTS.md
+  s_c3dfc021d79323::t_84473ccae0dea8 61,81,133-134
+src/components/views/url-resource-collection.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 25,43,60
+e2e/pages/workspace-page.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 17-81,218-226
+  s_c3dfc021d79323::t_1f336e9d0421cd 16,227
+src/app/api/taxonomy-tree/[operation]/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 216
+src/app/api/users/search/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-369
+src/components/workspace/share-dialog.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-443
+src/components/views/collection-read-error.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-89
+src/components/workspace/use-share-workspace.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-25
+src/lib/data-api/__tests__/client.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 357-410
+src/hooks/services/workspace/__tests__/use-workspace-directory.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 112,115-141
+  s_c3dfc021d79323::t_392bdf5b409fe2 113-114
+src/lib/taxon-view/narrowing-taxa.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-91
+src/app/api/data/[resource]/fasta/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 253
+src/components/navbars/__tests__/mobile-sheet-navigation.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 35,53,57,59
+src/hooks/views/use-narrowing-taxa.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-82
+src/lib/taxon-view/__tests__/narrowing-taxa.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-122
+docs/architecture.md
+  s_c3dfc021d79323::t_84473ccae0dea8 96-97,99,276,280-281,324,525,536
+src/test-helpers/in-memory-workspace-repository.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 22,44,166,272-292
+  s_c3dfc021d79323::t_3c4df694aff99a 293-295
+e2e/pages/command-palette.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 24-26,36,41-42,49-57
+src/app/api/users/search/route.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-87
+src/components/navbars/mobile-sheet-navigation.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 5,44,49,121-122,126
+src/components/shared/__tests__/data-table-rendering.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1196-1234
+src/components/shared/data-table.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 434-435,537,914-915,967,1012,1275,1409-1414,1417-1420,1422-1426
+src/app/api/data/[resource]/download/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 406
+e2e/tests/workspace-share.spec.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-162
+src/components/workspace/workspace-action-bar.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 25,53,152-153,170-177,204-205,221,231
+src/app/api/data/[resource]/__tests__/route.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 311
+src/components/errors/__tests__/error-status-line.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-42
+src/components/navbars/__tests__/desktop-navbar-data.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-80
+e2e/fixtures/overrides/index.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 11-13,17
+src/components/shared/grid/grid-footer.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 55
+src/components/views/__tests__/collection-read-error.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-100
+src/components/views/__tests__/resource-child-collection-paging.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 166,182-186
+src/components/views/collection-error-panel.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-40
+e2e/tests/a11y/keyboard.spec.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 8,14,578-579,584-585,628-678
+  s_c3dfc021d79323::t_4366cf392f84cb 679-680
+src/app/globals.css
+  s_c3dfc021d79323::t_84473ccae0dea8 57-60,188,284,365
+src/hooks/services/workspace/use-workspace-action-dispatch.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 130-136
+src/components/workspace/share-members-list.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-145
+src/app/(views)/taxonomy/[taxonId]/views/__tests__/view-factories.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 174,178,185,325-331
+src/hooks/use-user-search.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-20
+src/lib/users/__tests__/user-search.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-118
+src/lib/services/workspace/adapters/http-workspace-repository.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 28,176-193
+  s_c3dfc021d79323::t_b25d93708f308e 194-195
+src/components/organisms/taxon-views/protein-structures.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 16
+src/lib/api/query-retry.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 2,9,14-29,33-35
+src/components/views/__tests__/scope-too-broad-panel.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-184
+src/lib/data-api/client.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 10-14,28-35,37-40,46,50-52,167-181,186,193-200
+src/app/api/e2e-mock/[...path]/route.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1050
+src/hooks/__tests__/use-user-search.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-158
+src/lib/data-api/__tests__/join-too-broad.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-66
+src/lib/services/workspace/__tests__/share-rules.test.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-198
+src/components/workspace/__tests__/share-dialog.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-710
+src/lib/taxon-view/narrowing-display.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-75
+src/lib/taxon-view/popular-taxa.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 1-45
+src/components/navbars/desktop-navbar.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 97,99
+e2e/pages/action-rail.ts
+  s_c3dfc021d79323::t_84473ccae0dea8 67-71,201-203,205
+  s_c3dfc021d79323::t_e43c599c90a8eb 204,206
+src/components/views/__tests__/keyword-mode-resource-collections.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 13,63-79
+  s_c3dfc021d79323::t_2017221ac7a779 80
+src/hooks/views/__tests__/use-narrowing-taxa.test.tsx
+  s_c3dfc021d79323::t_84473ccae0dea8 1-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bcd6d684ff6e80ef573099d8cbcc550dcde28c88",
+  "prompts": {},
+  "sessions": {
+    "s_c3dfc021d79323": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d15bafbd-d7b8-4ca3-9fd5-42b52289d6bd",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

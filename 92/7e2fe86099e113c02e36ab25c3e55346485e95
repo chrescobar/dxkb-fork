@@ -1,0 +1,19 @@
+src/lib/forms/__tests__/taxonomy-lookup.test.ts
+  s_a1be26ee440285::t_70d9c09fdb042c 130,138-140
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "927e2fe86099e113c02e36ab25c3e55346485e95",
+  "prompts": {},
+  "sessions": {
+    "s_a1be26ee440285": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c0c4ecfa-e2bd-4d31-ac74-421a6135b8ec",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

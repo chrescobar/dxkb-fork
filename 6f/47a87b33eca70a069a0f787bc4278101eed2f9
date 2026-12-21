@@ -1,0 +1,175 @@
+src/app/api/data/[resource]/fasta/__tests__/route.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 253
+src/components/views/__tests__/collection-error-callout.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-127
+src/components/views/url-resource-collection.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 25,43,60
+src/app/advanced-search/influenza/__a11y__/search-type-chips.a11y.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 13-14,67
+src/components/errors/error-status-line.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-16
+src/hooks/views/__tests__/use-narrowing-taxa.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-136
+src/components/ui/__tests__/button-variants.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 54-55
+src/app/(views)/taxonomy/[taxonId]/views/__tests__/view-factories.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 174,178,185,325-331
+src/components/ui/__a11y__/dropdown-menu.a11y.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 44
+src/components/views/__tests__/collection-read-error.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-100
+src/components/views/scope-narrowing-parts.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-339
+src/lib/data-api/client.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 10-14,28-35,37-40,46,50-52,167-181,186,193-200
+src/components/search/__a11y__/option-selects.a11y.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 17-19,21,219
+src/components/shared/grid/grid-footer.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 55
+src/components/shared/data-table.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 434-435,537,914-915,967,1012,1275,1409-1414,1417-1420,1422-1426
+src/lib/taxon-view/__tests__/narrowing-display.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-85
+src/__tests__/graph-notice-contrast.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 124-127,137
+src/components/organisms/taxon-views/protein-structures.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 16
+src/components/navbars/__tests__/desktop-navbar-data.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-80
+src/lib/data-api/repository.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 32-37,70-77,79-82,87,91-101,103,1031-1047,1089-1092
+src/components/navbars/__tests__/theme-menu-options.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 46-47,51,53,55-56,60,62,64-65,68-69,83-84,93,96
+src/components/navbars/desktop-navbar.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 97,99
+src/lib/taxon-view/narrowing-display.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-75
+src/app/api/data/[resource]/download/__tests__/route.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 406
+src/lib/phylogeny/__tests__/archaeopteryx.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 179
+e2e/tests/header-hover-contrast.spec.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 47
+src/__tests__/theme-token-order.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 4
+src/components/interactions/graph-truncation-notice.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 31
+src/components/navbars/__tests__/mobile-sheet-navigation.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 35,53,57,59
+src/app/advanced-search/influenza/influenza-search-chips.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 14
+src/components/shared/__tests__/data-table-rendering.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1196-1234
+src/components/views/__tests__/resource-collection.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 3,9,46-47,223-227,2106,2163-2164,2194,2204-2205,2207,2385-2539
+e2e/pages/command-palette.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 24-26,36,41-42,49-57
+src/components/ui/navigation-menu.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 65
+src/components/views/__tests__/scope-too-broad-panel.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-184
+src/hooks/views/use-narrowing-taxa.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-82
+src/components/errors/__tests__/error-status-line.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-42
+src/lib/data-api/__tests__/client.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 357-410
+src/components/views/collection-error-callout.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-94
+src/lib/data-api/route-errors.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 14-16,27-33
+src/components/views/__tests__/resource-child-collection-paging.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 166,182-186
+src/lib/taxon-view/narrowing-taxa.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-91
+src/app/api/taxonomy-tree/[operation]/__tests__/route.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 216
+DESIGN.md
+  s_87143cf73e16a8::t_2b98afe8829e93 56,63
+src/components/ui/button-variants.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 10,19,48
+src/components/navbars/mobile-sheet-navigation.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 5,44,49,121-122,126
+src/components/views/resource-collection.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 7-12,216-217,249,267,796-798,810-812,852-853,855-860,863,866,974,976-985
+src/lib/taxon-view/__tests__/narrowing-taxa.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-122
+src/lib/taxon-view/popular-taxa.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-45
+src/components/shared/__tests__/ghost-rows.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-65
+src/components/compare-region/__tests__/compare-region-command-bar.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 128
+public/auspice-dark.css
+  s_87143cf73e16a8::t_2b98afe8829e93 14,20-21,29-30
+AGENTS.md
+  s_87143cf73e16a8::t_2b98afe8829e93 61,81,141
+.claude/rules/testing.md
+  s_87143cf73e16a8::t_2b98afe8829e93 87
+src/components/navbars/__tests__/user-avatar-theme-submenu.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 76,101,105-110,112,132,140,150-153
+src/styles/__tests__/themes.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 4-5,11-12
+src/lib/api/__tests__/query-retry.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 19-36
+docs/architecture.md
+  s_87143cf73e16a8::t_2b98afe8829e93 99,383,467,470,525,532-534
+src/lib/data-api/__tests__/repository-upstream-failures.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 134,149,164-174,176-268,458-504
+  s_87143cf73e16a8::t_79a75e54e94255 505
+src/components/detail-panel/panel-band.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 10
+src/hooks/__tests__/use-applied-theme.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 20,22
+src/components/views/collection-read-error.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-89
+src/lib/api/query-retry.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 2,9,14-29,33-35
+src/components/shared/grid/ghost-rows.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-171
+src/lib/data-api/__tests__/join-too-broad.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-66
+src/__tests__/theme-contrast.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 116,248-266,891-892,970-971,1049
+src/test-helpers/theme-css.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 6
+src/app/api/data/[resource]/__tests__/route.test.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 311
+src/app/globals.css
+  s_87143cf73e16a8::t_2b98afe8829e93 57-60,188,284,365,834-835
+src/styles/themes.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1
+src/components/views/collection-error-panel.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-40
+src/components/views/scope-narrowing-chooser.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-177
+src/components/views/scope-too-broad-panel.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 1-59
+e2e/README.md
+  s_87143cf73e16a8::t_2b98afe8829e93 337
+src/components/views/__tests__/keyword-mode-resource-collections.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 13,63-79
+  s_87143cf73e16a8::t_59495d5581b6e1 80
+src/lib/data-api/join-too-broad.ts
+  s_87143cf73e16a8::t_2b98afe8829e93 1-37
+src/components/navbars/theme-menu-options.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 10,14,17-23,25-33
+src/components/__tests__/theme-provider.test.tsx
+  s_87143cf73e16a8::t_2b98afe8829e93 54,56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6f47a87b33eca70a069a0f787bc4278101eed2f9",
+  "prompts": {},
+  "sessions": {
+    "s_87143cf73e16a8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "5bf18067-1732-4caf-a87c-f4c27a64ed66",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

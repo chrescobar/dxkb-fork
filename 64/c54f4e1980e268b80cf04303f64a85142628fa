@@ -1,0 +1,37 @@
+src/components/navbars/__tests__/mobile-sheet-navigation.test.tsx
+  s_da682738fd78fb::t_aaaddda0a7b1cb 8,61,77-98,217-222,224,226-229
+  s_da682738fd78fb::t_3ba244bc6903e2 223,225
+  s_da682738fd78fb::t_a32601829e0db4 230
+src/components/navbars/__tests__/desktop-navbar-data.test.tsx
+  s_da682738fd78fb::t_3ba244bc6903e2 85,94,113-114
+  s_da682738fd78fb::t_aaaddda0a7b1cb 9,56,69-84,86-93,95-99,112,115-120
+src/components/navbars/desktop-navbar.tsx
+  s_da682738fd78fb::t_9e06794ff9b8aa 106
+  s_da682738fd78fb::t_e82a82e90b6979 10
+docs/architecture.md
+  s_da682738fd78fb::t_259e55b4d93f58 530
+src/components/navbars/__tests__/navbar-links.test.ts
+  s_da682738fd78fb::t_aaaddda0a7b1cb 8,27-31,37,44-51
+src/components/navbars/mobile-sheet-navigation.tsx
+  s_da682738fd78fb::t_fdfcfbea24c066 45
+  s_da682738fd78fb::t_771d587d9f157b 19
+src/components/navbars/navbar-links.ts
+  s_da682738fd78fb::t_b319f72efa93fb 48,55
+  s_da682738fd78fb::t_625421046f54b9 405
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "64c54f4e1980e268b80cf04303f64a85142628fa",
+  "prompts": {},
+  "sessions": {
+    "s_da682738fd78fb": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a5164920-541e-4191-abc2-d10df5041d7f",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

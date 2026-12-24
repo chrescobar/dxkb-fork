@@ -1,0 +1,19 @@
+e2e/tests/workspace-browse.spec.ts
+  s_a48aac8a7550ec::t_69d2cf90b39116 271-273
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "813fa9de5051c53c5c5331b47ffa37aa4ff68488",
+  "prompts": {},
+  "sessions": {
+    "s_a48aac8a7550ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "97b7ed4f-07a6-4ba7-9cc1-0748ceab4493",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

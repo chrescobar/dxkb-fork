@@ -1,0 +1,22 @@
+e2e/tests/workspace-browse.spec.ts
+  s_a48aac8a7550ec::t_53df62f9351661 11
+  s_a48aac8a7550ec::t_c128d0659fe704 285
+  s_a48aac8a7550ec::t_89f584ecf940b1 247-284,286
+  s_a48aac8a7550ec::t_18ff8f9bfa687b 287-288
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9b7d5a19df029974b865810a744eb946c250120c",
+  "prompts": {},
+  "sessions": {
+    "s_a48aac8a7550ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "97b7ed4f-07a6-4ba7-9cc1-0748ceab4493",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

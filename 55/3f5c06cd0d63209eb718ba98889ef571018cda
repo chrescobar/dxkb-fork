@@ -1,0 +1,67 @@
+docs/architecture.md
+  s_a48aac8a7550ec::t_c1969d506864cc 279-280
+src/components/workspace/__tests__/workspace-browser-rendering.test.tsx
+  s_a48aac8a7550ec::t_52fba1937c367f 427,440,447-448
+  s_a48aac8a7550ec::t_dc394d4d67f393 21,44,67-71,1347-1385
+  s_a48aac8a7550ec::t_5450144b8cf260 1386-1387
+e2e/tests/workspace-rail.spec.ts
+  s_a48aac8a7550ec::t_c1969d506864cc 122,177,188
+src/components/workspace/workspace-browser.tsx
+  s_a48aac8a7550ec::t_be47691277d964 356
+src/hooks/services/workspace/__tests__/use-workspace-action-dispatch.test.tsx
+  s_a48aac8a7550ec::t_fdb0a77398e362 599-645
+  s_a48aac8a7550ec::t_9197b53e09e72a 17
+  s_a48aac8a7550ec::t_0dab10c99ca7a9 32,35-39
+  s_c37c57f160c0c1::t_8bffa924d09259 646-647
+e2e/tests/workspace-share.spec.ts
+  s_a48aac8a7550ec::t_c1969d506864cc 31,53
+src/components/workspace/workspace-action-bar.tsx
+  s_a48aac8a7550ec::t_713286ba91847c 67
+  s_a48aac8a7550ec::t_b3a090144b8e5a 5
+  s_a48aac8a7550ec::t_9800c89565d5f0 102-106
+  s_a48aac8a7550ec::t_30f4bd387f9ebf 34
+  s_a48aac8a7550ec::t_519136f379ae6f 101
+  s_a48aac8a7550ec::t_109f5f727bc7ff 107
+src/components/workspace/__tests__/workspace-dialogs.test.tsx
+  s_a48aac8a7550ec::t_3944eaccef1ae4 433
+src/hooks/services/workspace/use-workspace-action-dispatch.ts
+  s_a48aac8a7550ec::t_67626489198af9 25-26
+  s_a48aac8a7550ec::t_17c62c7d48cbfe 38,47
+  s_a48aac8a7550ec::t_3a29ca63028b7a 162-169
+  s_a48aac8a7550ec::t_171535c5977e8a 170-172
+src/components/workspace/__tests__/workspace-action-bar.test.tsx
+  s_a48aac8a7550ec::t_60281b1b7429fc 171-176
+  s_a48aac8a7550ec::t_b123df4c083dd4 256
+  s_a48aac8a7550ec::t_9ded17e5f3b451 212
+  s_a48aac8a7550ec::t_44456a632d1083 409
+  s_a48aac8a7550ec::t_2f9d8d00f6ccfe 264
+  s_a48aac8a7550ec::t_2514cbd8757d50 227-228
+  s_a48aac8a7550ec::t_b09c5008759d24 373
+  s_a48aac8a7550ec::t_788c56e28efacf 38-43
+  s_a48aac8a7550ec::t_441d3b977cb620 132,142,144
+  s_a48aac8a7550ec::t_e48a301eb92add 229
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "553f5c06cd0d63209eb718ba98889ef571018cda",
+  "prompts": {},
+  "sessions": {
+    "s_a48aac8a7550ec": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "97b7ed4f-07a6-4ba7-9cc1-0748ceab4493",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    },
+    "s_c37c57f160c0c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd5d5955-488a-4902-8168-742b95042905",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

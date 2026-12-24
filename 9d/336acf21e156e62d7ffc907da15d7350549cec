@@ -1,0 +1,26 @@
+src/components/workspace/workspace-action-bar.tsx
+  s_c37c57f160c0c1::t_24c21007615f9b 24-27,72-81,135,181
+src/lib/services/workspace/helpers.ts
+  s_c37c57f160c0c1::t_24c21007615f9b 2,133-134,140-142
+  s_c37c57f160c0c1::t_f1354b6350f94b 143-144
+src/components/workspace/__tests__/workspace-action-bar.test.tsx
+  s_c37c57f160c0c1::t_24c21007615f9b 106-124,163-164,192-197,229-234
+docs/architecture.md
+  s_c37c57f160c0c1::t_e4878fd9b8796d 279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9d336acf21e156e62d7ffc907da15d7350549cec",
+  "prompts": {},
+  "sessions": {
+    "s_c37c57f160c0c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd5d5955-488a-4902-8168-742b95042905",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

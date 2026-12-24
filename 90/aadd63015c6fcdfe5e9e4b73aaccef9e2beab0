@@ -1,0 +1,23 @@
+src/lib/services/workspace/adapters/__tests__/http-workspace-repository.test.ts
+  s_40bf8734b40f23::t_de8707309ed09b 258-276
+src/lib/services/workspace/adapters/rpc.ts
+  s_40bf8734b40f23::t_a68c547fcb8393 35-45
+  s_40bf8734b40f23::t_886bbe56fdd46c 6
+  s_40bf8734b40f23::t_31dca6f103c842 77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "90aadd63015c6fcdfe5e9e4b73aaccef9e2beab0",
+  "prompts": {},
+  "sessions": {
+    "s_40bf8734b40f23": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ab72cc5-b15a-460f-9d22-dad323d25a13",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

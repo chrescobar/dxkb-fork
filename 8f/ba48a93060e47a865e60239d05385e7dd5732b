@@ -1,0 +1,21 @@
+src/components/services/__tests__/rcsb-entry-id-input.test.tsx
+  s_06f9b8f716dbc6::t_5924cf89c5543c 185-220
+src/components/services/rcsb-entry-id-input.tsx
+  s_06f9b8f716dbc6::t_4a2ef1d621dcf7 78-79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8fba48a93060e47a865e60239d05385e7dd5732b",
+  "prompts": {},
+  "sessions": {
+    "s_06f9b8f716dbc6": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cc2bab62-9198-4967-9dff-c2205e82b734",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}

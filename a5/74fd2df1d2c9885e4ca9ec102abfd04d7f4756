@@ -1,0 +1,46 @@
+src/hooks/services/workspace/use-workspace-action-dispatch.ts
+  s_c37c57f160c0c1::t_4684171d9c7b94 16
+  s_c37c57f160c0c1::t_36c399a8e987f0 170-171
+src/components/workspace/workspace-action-bar.tsx
+  s_c37c57f160c0c1::t_dde3043d6ef3b7 109
+  s_c37c57f160c0c1::t_b6c32567ef260f 26-29
+  s_c37c57f160c0c1::t_a8cce547586a71 245-248
+  s_c37c57f160c0c1::t_1ace63a411ae61 108
+  s_c37c57f160c0c1::t_c7f57161e83056 270,272-274
+  s_c37c57f160c0c1::t_07a227ec92accb 191-195
+  s_c37c57f160c0c1::t_e4adbca1a70191 58-59
+src/lib/services/workspace/download-rules.ts
+  s_c37c57f160c0c1::t_c6c920f161b930 1-22
+src/hooks/services/workspace/__tests__/use-workspace-action-dispatch.test.tsx
+  s_c37c57f160c0c1::t_9990de04204e05 769
+  s_c37c57f160c0c1::t_94ff2a33590e35 334,336-337,341,345,348-365,367-377
+e2e/pages/action-rail.ts
+  s_c37c57f160c0c1::t_be33246a471e34 31-32,35-37
+src/lib/services/workspace/__tests__/download-rules.test.ts
+  s_c37c57f160c0c1::t_9a3ff9d3454d9b 1-65
+src/components/workspace/__tests__/workspace-action-bar.test.tsx
+  s_c37c57f160c0c1::t_ba652e1ae7f7a8 473-493
+  s_c37c57f160c0c1::t_66715e9c59e46a 230-236
+  s_c37c57f160c0c1::t_704d789631c036 185-196
+  s_c37c57f160c0c1::t_bc0f9306adb9d6 446-462
+e2e/README.md
+  s_c37c57f160c0c1::t_eb6fff8930e3d1 154
+docs/architecture.md
+  s_c37c57f160c0c1::t_313b2b00b1ac9a 279
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a574fd2df1d2c9885e4ca9ec102abfd04d7f4756",
+  "prompts": {},
+  "sessions": {
+    "s_c37c57f160c0c1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bd5d5955-488a-4902-8168-742b95042905",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Chris Escobar <chrescobar@uchicago.edu>"
+    }
+  }
+}
